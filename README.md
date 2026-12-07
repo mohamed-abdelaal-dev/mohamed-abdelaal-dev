@@ -69,6 +69,7 @@ Oct 2022 to Jan 2023
 ### Education
 
 B.Sc. Computer and Information Sciences, Delta Higher Institute of Computers (2019 to 2023)
+
 Full-Stack Web Development Diploma, Mansoura University (2021 to 2022)
 
 Arabic (native), English (professional)
