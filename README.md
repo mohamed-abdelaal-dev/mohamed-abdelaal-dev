@@ -2,7 +2,7 @@
 
 I'm Mohamed, based in Cairo. I build production web platforms for government and enterprise clients in Saudi Arabia, with 3.5+ years of Angular plus React and Next.js. My strongest areas are server-side rendering, web performance, payments and single sign-on.
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-abdelaal-dev/) · [muhammad11abdelaal@gmail.com](mailto:muhammad11abdelaal@gmail.com)
+[Portfolio](https://mohamed-abdelaal-dev.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mohamed-abdelaal-dev/) · [muhammad11abdelaal@gmail.com](mailto:muhammad11abdelaal@gmail.com)
 
 ### Highlights
 
