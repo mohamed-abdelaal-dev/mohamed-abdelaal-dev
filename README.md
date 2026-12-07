@@ -1,25 +1,76 @@
-Hi, I'm Mohamed. I'm a senior frontend developer in Cairo.
+## Senior Frontend Developer | Angular, React, Next.js
 
-I mostly work with Angular (3.5+ years), and I also build with React and Next.js. Most of my work is for government and enterprise clients in Saudi Arabia, in Arabic and English.
+I'm Mohamed, based in Cairo. I build production web platforms for government and enterprise clients in Saudi Arabia, with 3.5+ years of Angular plus React and Next.js. My strongest areas are server-side rendering, web performance, payments and single sign-on.
 
-### What I'm working on
+[LinkedIn](https://www.linkedin.com/in/mohamed-abdelaal-dev/) · [muhammad11abdelaal@gmail.com](mailto:muhammad11abdelaal@gmail.com)
 
-I'm the lead frontend contributor on [Waqfy](https://waqfy.sa), a national donation platform for Waqf. It runs Angular 17 with server-side rendering. I look after SSR, performance, payments (cards and Apple Pay) and single sign-on.
+### Highlights
 
-The product page was slow under load, with a p95 of 17.7s in load testing. I added caching in front of SSR and capped how many renders can run at once. Cached pages now answer in under 10ms and fresh renders take about 2s.
+- Cut a product page's p95 from **17.7s to under 10ms** cached and about 2s fresh, in load testing
+- Lead frontend contributor on **[Waqfy](https://waqfy.sa)**, a national donation platform in production
+- Led a new **Angular 20** portal from the first commit
+- Shipped card and **Apple Pay** payments and cross-domain **single sign-on**
 
-### Other work
+### Experience
 
-I led the frontend of an Angular 20 accreditation portal for a Saudi medical institution, starting from the first commit.
+#### Frontend Developer, 2P Perfect Presentation
+Jul 2024 to present · Saudi government and enterprise clients
 
-I've also redesigned government and university sites to the Saudi DGA design system, including work for the Ministry of Hajj and Umrah and Princess Nourah University.
+**Waqfy**, national Waqf donation platform (Angular 17, SSR, Express, RxJS, Tailwind CSS)
+- Work across donations, payments, user accounts, entity dashboards and the Arabic and English public website
+- Designed SSR caching with request coalescing, render limits and a fallback
+- Reduced server API calls per render from 5 to 1 and set long-term caching for static bundles
+- Own payments: cards, Apple Pay, cart, receipts and recurring donations
+- Built single sign-on so partner government portals can sign users in through Waqfy
+- Improved mobile LCP and added consent-first analytics
 
-That code belongs to the clients, so you won't find it here. The pinned repos are my own practice projects.
+**Continuing medical education accreditation portal** (Angular 20, Signals, Docker)
+- Led the frontend from the first commit, on the Saudi DGA design system
+- Feature-based architecture with Signal Stores, role-based access and multi-step forms against an OpenAPI contract
+- Docker and Nginx, deployed with Azure Pipelines
 
-### Tools I use
+**Fellowship and residency application portal** (Angular 20, Tailwind CSS, Docker)
+- Built the frontend end to end: verified registration, multi-step forms with auto-save and document upload
+- Built the staff screens for reviewing applications and managing users and roles
 
-TypeScript, RxJS, Signals, Tailwind and SCSS. Node/Express for SSR. Playwright and Jasmine for tests, Docker and Azure Pipelines to ship. I use Claude Code and Codex daily, and I review and test what they write.
+**Government and university platforms** (Angular, TypeScript, RxJS)
+- Redesigns to the Saudi DGA design system with accessibility and RTL/LTR, plus production fixes
+- Includes the Ministry of Hajj and Umrah, Princess Nourah University, El Jouf University, Amanah and Elmadinah
 
-### Contact
+#### Frontend Developer, Orial
+Jan 2024 to Jun 2024
+- Built role-based dashboards for the Etqaan education platform: admins, teachers, schools, students and parents
+- Took features from requirements to deployment with backend engineers and stakeholders
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-abdelaal-dev/) or [muhammad11abdelaal@gmail.com](mailto:muhammad11abdelaal@gmail.com)
+#### Frontend Developer, Empresoft (remote, Jordan)
+Jun 2023 to Sep 2023
+- Built Angular screens on REST APIs and fixed production bugs
+
+#### Freelance Frontend Developer
+Jan 2023 to Jun 2023
+- Built web projects with **Next.js** and **React**, including HAFAH, an app with real-time chat over WebSockets
+
+#### Frontend Developer Intern, Orial
+Oct 2022 to Jan 2023
+
+### Skills
+
+| | |
+|---|---|
+| Frameworks | Angular (13 to 20), React, Next.js |
+| Language and state | TypeScript, JavaScript (ES6+), RxJS, Angular Signals, Signal Stores |
+| Architecture | Standalone components, zoneless, feature-based structure, route guards, interceptors, RBAC |
+| UI | HTML, CSS, SCSS, Tailwind CSS, Bootstrap, responsive design, RTL/LTR, i18n, WCAG, Figma |
+| Performance | Server-side rendering (SSR), Node.js/Express, prerendering, caching, Core Web Vitals, code splitting |
+| APIs and security | REST, WebSockets, OpenAPI, payment gateways, OAuth 2.0, JWT, SSO, CSRF protection |
+| Testing and delivery | Jasmine, Karma, Playwright, Docker, Nginx, Azure DevOps, Azure Pipelines, Git, Scrum |
+| AI tools | Claude Code, Codex, MCP, spec-driven development. I review and test what they write. |
+
+### Education
+
+B.Sc. Computer and Information Sciences, Delta Higher Institute of Computers (2019 to 2023)
+Full-Stack Web Development Diploma, Mansoura University (2021 to 2022)
+
+Arabic (native), English (professional)
+
+Client code is private. The pinned repos are my own practice projects.
